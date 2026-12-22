@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="ro">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Salvia | Restaurant și bar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: rgb(246, 240, 228);
+        }
+
+        h2 {
+            scroll-margin-top: 90px;
+            color: rgb(31, 58, 50);
+        }
+
+        .meniu-sus {
+            background-color: rgb(31, 58, 50);
+        }
+
+        .meniu-sus .navbar-brand img {
+            height: 50px;
+            margin-right: 10px;
+            border-radius: 50%;
+        }
+
+        .meniu-sus .navbar-brand,
+        .meniu-sus .nav-link {
+            color: rgb(246, 240, 228);
+        }
+
+        .meniu-sus .nav-link:hover {
+            color: rgb(200, 155, 74);
+        }
+
+        .carousel-item .ratio img {
+            object-fit: cover;
+        }
+
+        .carousel-caption {
+            background-color: rgba(31, 58, 50, 0.7);
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-header {
+            background-color: rgb(200, 155, 74);
+        }
+
+        .evenimente-img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+
+        .galerie img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+
+        .subsol {
+            background-color: rgb(18, 36, 31);
+            color: white;
+        }
+
+        .subsol a {
+            color: white;
+        }
+
+        .subsol .social i {
+            font-size: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="navbar navbar-expand-md navbar-dark meniu-sus sticky-top">
+        <nav class="container-xxl">
+            <a class="navbar-brand" href="index.html">
+                <img src="./imagini/logo.jpg" alt="Logo Salvia, o vânătă veselă">Salvia
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal"
+                aria-controls="meniuPrincipal" aria-expanded="false" aria-label="Deschide meniul">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="meniuPrincipal">
+                <ul class="nav flex-column flex-md-row">
+                    <li class="nav-item"><a class="nav-link" href="#poveste">Povestea noastră</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#specialitati">Specialități</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bar">Bar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#evenimente">Evenimente</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galerie">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div id="caruselSalvia" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#caruselSalvia" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Imaginea 1"></button>
+            <button type="button" data-bs-target="#caruselSalvia" data-bs-slide-to="1" aria-label="Imaginea 2"></button>
+            <button type="button" data-bs-target="#caruselSalvia" data-bs-slide-to="2" aria-label="Imaginea 3"></button>
+            <button type="button" data-bs-target="#caruselSalvia" data-bs-slide-to="3" aria-label="Imaginea 4"></button>
+            <button type="button" data-bs-target="#caruselSalvia" data-bs-slide-to="4" aria-label="Imaginea 5"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="ratio ratio-21x9">
+                    <img src="./imagini/5.jpg" class="d-block w-100" alt="Barul restaurantului, cu rafturi de sticle">
+                </div>
+                <div class="carousel-caption rounded d-none d-md-block">
+                    <p class="h5">Bine ați venit</p>
+                    <p>Mâncare bună și seri liniștite.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="ratio ratio-21x9">
+                    <img src="./imagini/1.jpg" class="d-block w-100" alt="Pâine prăjită cu avocado, ou și spanac">
+                </div>
+                <div class="carousel-caption rounded d-none d-md-block">
+                    <p class="h5">Bucătărie de sezon</p>
+                    <p>Ingrediente proaspete în fiecare zi.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="ratio ratio-21x9">
+                    <img src="./imagini/4.jpg" class="d-block w-100" alt="Patru cocktailuri colorate pe o masă de lemn">
+                </div>
+                <div class="carousel-caption rounded d-none d-md-block">
+                    <p class="h5">Cocktailuri</p>
+                    <p>Rețete clasice și rețete ale casei.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="ratio ratio-21x9">
+                    <img src="./imagini/2.jpg" class="d-block w-100" alt="Aripioare de pui cu ardei">
+                </div>
+                <div class="carousel-caption rounded d-none d-md-block">
+                    <p class="h5">Gustări</p>
+                    <p>Aripioare picante, numai bune de împărțit.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="ratio ratio-21x9">
+                    <img src="./imagini/3.jpg" class="d-block w-100" alt="Bucătar care pregătește un preparat">
+                </div>
+                <div class="carousel-caption rounded d-none d-md-block">
+                    <p class="h5">Echipa noastră</p>
+                    <p>Gătim cu răbdare și atenție.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#caruselSalvia" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#caruselSalvia" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Următor</span>
+        </button>
+    </div>
+
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-12">
+                <p>
+                    Bine ați venit la Salvia, un restaurant și bar unde mâncarea bună se întâlnește cu serile lungi,
+                    petrecute printre prieteni. De la un brunch târziu de weekend până la un cocktail după cină, aici
+                    găsiți un loc cald, relaxat, în care nu vă grăbește nimeni. Bucătăria noastră lucrează cu
+                    ingrediente proaspete, iar barul are o carte de băuturi care se schimbă odată cu anotimpurile.
+                </p>
+                <p>
+                    Mai jos aflați povestea noastră, preparatele pe care oaspeții le comandă cel mai des, ce găsiți la
+                    bar și ce evenimente organizăm. Dacă vă hotărâți să veniți, vă recomandăm să rezervați o masă, mai
+                    ales vineri și sâmbătă seara.
+                </p>
+                <hr>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 id="poveste">Povestea noastră</h2>
+        <div class="row mt-3">
+            <div class="col-12 col-md-6">
+                <img class="w-100 rounded mb-3" src="./imagini/PovesteaNoastra.jpg"
+                    alt="Plăcuță cu textul Open la intrare">
+            </div>
+            <div class="col-12 col-md-6">
+                <p>Salvia a pornit din dorința de a aduce la aceeași masă prietenii, mâncarea gătită în casă și un
+                    bar primitor. Am deschis ușile în 2019, într-o clădire veche din centrul orașului, cu doar zece
+                    mese și un meniu scris de mână pe o tablă.</p>
+                <p>În timp, locul a crescut odată cu oaspeții lui. Astăzi avem o sală principală, un bar și un colț
+                    dedicat sushi-ului, dar am păstrat ideea de la început: mâncare simplă, făcută cu grijă.</p>
+                <h3 class="h5">Filosofia noastră</h3>
+                <p>Schimbăm meniul în funcție de anotimp și lucrăm cu producători din zonă.</p>
+                <a class="btn btn-success" href="#contact">Rezervă o masă</a>
+            </div>
+        </div>
+        <div class="row mt-3">
+            <div class="col-12 col-md-6">
+                <h3 class="h5">Ingredientele</h3>
+                <p>Legumele și ierburile aromatice vin de la mici fermieri din apropiere, iar pâinea, pastele și
+                    blaturile de pizza se fac zilnic în bucătăria noastră. Carnea o alegem de la furnizori care ne pot
+                    spune de unde provine fiecare lot.</p>
+            </div>
+            <div class="col-12 col-md-6">
+                <h3 class="h5">Echipa</h3>
+                <p>În spatele preparatelor stă o echipă de bucătari cu experiență, iar la bar lucrează barmani care
+                    își pregătesc singuri siropurile și infuziile. Ne place să ne cunoaștem oaspeții și să le
+                    recomandăm ce să încerce în funcție de gustul lor.</p>
+            </div>
+        </div>
+        <hr>
+    </div>
+
+
+    <div class="container">
+        <h2 id="specialitati">Specialitățile casei</h2>
+        <p>Trei preparate pe care oaspeții noștri le cer cel mai des.</p>
+        <div class="row">
+            <div class="col-12 col-md-4">
+                <div class="card h-100 mb-3">
+                    <div class="card-header">Paste</div>
+                    <img src="./imagini/card1.jpg" class="card-img-top" alt="Paste fusilli cu busuioc">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Fusilli <span class="badge text-bg-danger">Popular</span></h3>
+                        <p class="card-text">Fusilli colorați, fierți al dente, cu sos de roșii coapte, usturoi, ulei de
+                            măsline
+                            și busuioc proaspăt.</p>
+                        <p class="card-text text-muted">350 g · Opțiune vegetariană</p>
+                        <p class="card-text fw-bold">42 lei / porție</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card h-100 mb-3">
+                    <div class="card-header">Brunch</div>
+                    <img src="./imagini/card2.jpg" class="card-img-top" alt="Pâine prăjită cu avocado și ou poșat">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Toast cu avocado <span class="badge text-bg-success">Disponibil</span>
+                        </h3>
+                        <p class="card-text">Pâine de casă prăjită, cremă de avocado, ou poșat, spanac baby și fulgi de
+                            chili.
+                            Se servește până la ora 15:00.</p>
+                        <p class="card-text text-muted">280 g · Opțiune vegetariană</p>
+                        <p class="card-text fw-bold">36 lei / porție</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card h-100 mb-3">
+                    <div class="card-header">Pizza</div>
+                    <img src="./imagini/card3.jpg" class="card-img-top" alt="Pizza cu salam, ciuperci și ardei iute">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Pizza casei <span class="badge text-bg-warning">Ofertă</span></h3>
+                        <p class="card-text">Blat subțire, dospit 48 de ore, cu sos de roșii, mozzarella, salam picant,
+                            șuncă,
+                            ciuperci și ardei iute.</p>
+                        <p class="card-text text-muted">Diametru 32 cm · Și la pachet</p>
+                        <p class="card-text fw-bold">45 lei / porție</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr class="mt-4">
+    </div>
+
+
+    <div class="container">
+        <h3>Colțul de sushi</h3>
+        <p>Role și nigiri pregătite pe loc, în fiecare vineri și sâmbătă, între orele 17:00 și 23:00. Peștele
+            ajunge proaspăt de două ori pe săptămână, iar orezul se gătește în fiecare zi, după rețeta chef-ului
+            nostru. Puteți comanda porții individuale sau platouri pentru mai multe persoane.</p>
+        <img class="img-fluid rounded shadow" src="./imagini/sushi.jpg"
+            alt="Cinci feluri de sushi: role, nigiri și sashimi">
+        <div class="row mt-4">
+            <div class="col-12 col-md-4">
+                <h3 class="h5">Role</h3>
+                <p>Uramaki cu somon, avocado și cremă de brânză, acoperite cu sos de wasabi. Opt bucăți pe porție, de
+                    la 38 lei.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <h3 class="h5">Nigiri</h3>
+                <p>Orez presat cu felii subțiri de ton, somon sau creveți. Se comandă câte două bucăți, de la 18
+                    lei.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <h3 class="h5">Tempura</h3>
+                <p>Role prăjite în pesmet crocant, cu carne de crab și legume. Se servesc calde, cu sos dulce-iute, de
+                    la 42 lei.</p>
+            </div>
+        </div>
+        <hr class="mt-4">
+    </div>
+
+
+    <div class="container">
+        <h2 id="bar">La bar</h2>
+        <p>Alegeți băutura potrivită pentru seara voastră. Barul este deschis în fiecare zi, iar în weekend
+            rămâne deschis până târziu.</p>
+        <div class="row">
+            <div class="col-12 col-md-7">
+                <div class="accordion" id="listaBauturi">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#cocktailuri" aria-expanded="true" aria-controls="cocktailuri">
+                                Cocktailuri
+                            </button>
+                        </h3>
+                        <div id="cocktailuri" class="accordion-collapse collapse show" data-bs-parent="#listaBauturi">
+                            <div class="accordion-body">
+                                Negroni, spritz, mojito și limonadă cu gin și salvie, pregătite cu siropuri făcute în
+                                casă. În fiecare lună apare un cocktail nou, creat de barmanii noștri. Prețurile
+                                încep de la 25 lei.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#vinuri" aria-expanded="false" aria-controls="vinuri">
+                                Vinuri
+                            </button>
+                        </h3>
+                        <div id="vinuri" class="accordion-collapse collapse" data-bs-parent="#listaBauturi">
+                            <div class="accordion-body">
+                                Vinuri românești albe, roze și roșii, de la crame mici din Transilvania și Dealu
+                                Mare. Le puteți comanda la pahar, de la 14 lei, sau la sticlă. Vă ajutăm cu
+                                plăcere să alegeți vinul potrivit pentru preparatul vostru.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#bere" aria-expanded="false" aria-controls="bere">
+                                Bere
+                            </button>
+                        </h3>
+                        <div id="bere" class="accordion-collapse collapse" data-bs-parent="#listaBauturi">
+                            <div class="accordion-body">
+                                Bere la sticlă și la halbă, blondă, brună și nefiltrată, de la berării artizanale din
+                                țară. În fiecare miercuri avem degustări, iar halba începe de la 12 lei.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faraAlcool" aria-expanded="false" aria-controls="faraAlcool">
+                                Fără alcool
+                            </button>
+                        </h3>
+                        <div id="faraAlcool" class="accordion-collapse collapse" data-bs-parent="#listaBauturi">
+                            <div class="accordion-body">
+                                Limonade făcute în casă, infuzii de plante, sucuri proaspete și cafea de
+                                specialitate, din boabe prăjite local. Avem și cocktailuri fără alcool, pentru cei
+                                care vor să se bucure de aceeași atmosferă.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-5">
+                <img class="w-100 rounded mt-3 mt-md-0" src="./imagini/bar-nou.jpg"
+                    alt="Barul restaurantului, cu rafturi de sticle">
+            </div>
+        </div>
+        <hr class="mt-4">
+    </div>
+
+
+    <div class="container">
+        <h2 id="evenimente">Evenimente</h2>
+        <p>Seri tematice pentru gașca ta. Intrarea este liberă la toate evenimentele, dar locurile sunt limitate,
+            așa că vă rugăm să rezervați din timp.</p>
+        <div class="row">
+            <div class="col-12 col-md-4 mb-3">
+                <img class="w-100 rounded evenimente-img" src="./imagini/bere.jpg"
+                    alt="Bere turnată din sticlă în pahar">
+                <h3 class="h5 mt-2">Miercurea berii</h3>
+                <p>Degustare de bere artizanală, de la ora 19:00. Încercați patru sortimente de la berării locale,
+                    servite
+                    alături de gustări sărate. O rundă de degustare costă 40 lei.</p>
+            </div>
+            <div class="col-12 col-md-4 mb-3">
+                <img class="w-100 rounded evenimente-img" src="./imagini/skandenberg.jpg"
+                    alt="Doi bărbați care joacă skandenberg la masă">
+                <h3 class="h5 mt-2">Joia de skandenberg</h3>
+                <p>Turneu prietenesc, în fiecare joi, de la ora 20:00. Participați în echipe sau individual, iar
+                    câștigătorii primesc băuturi și deserturi din partea casei.</p>
+            </div>
+            <div class="col-12 col-md-4 mb-3">
+                <img class="w-100 rounded evenimente-img" src="./imagini/oktoberfest.jpg"
+                    alt="Ilustrație cu doi petrecăreți în costume bavareze">
+                <h3 class="h5 mt-2">Oktoberfest</h3>
+                <p>Muzică, preparate bavareze și voie bună în fiecare toamnă, timp de două săptămâni. Meniul special
+                    include cârnați, covrigi și halbe mari de bere, iar personalul poartă costume tradiționale.</p>
+            </div>
+        </div>
+        <img class="img-fluid" src="./imagini/sticle.png" alt="Șapte sticle de băuturi desenate">
+        <hr class="mt-4">
+    </div>
+
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h2 id="program">Program și rezervări</h2>
+            </div>
+        </div>
+        <div class="row mt-3">
+            <div class="col-12 col-md-6">
+                <h3 class="h5">Program</h3>
+                <p class="mb-1">Luni – joi: 12:00 – 23:00</p>
+                <p class="mb-1">Vineri – sâmbătă: 12:00 – 01:00</p>
+                <p>Duminică: 12:00 – 22:00</p>
+                <p>Bucătăria se închide cu o oră înainte de program.</p>
+            </div>
+            <div class="col-12 col-md-6">
+                <h3 class="h5">Rezervări</h3>
+                <p>Pentru grupuri mai mari de șase persoane și pentru serile cu evenimente, vă rugăm să rezervați masa
+                    cu
+                    cel puțin o zi înainte. Ne puteți suna sau ne puteți scrie pe e-mail, iar noi vă confirmăm cât mai
+                    repede. Organizăm și zile de naștere sau mese de firmă, în sala principală.</p>
+                <a class="btn btn-success" href="#contact">Vezi datele de contact</a>
+            </div>
+        </div>
+        <hr class="mt-4">
+    </div>
+
+    <div class="container">
+        <h2 id="galerie">Galerie</h2>
+        <p>Câteva momente din restaurantul nostru.</p>
+        <div class="row galerie">
+            <div class="col-6 col-lg-3 mb-3">
+                <img class="img-thumbnail w-100" src="./imagini/5.jpg" alt="Tejgheaua barului">
+            </div>
+            <div class="col-6 col-lg-3 mb-3">
+                <img class="img-thumbnail w-100" src="./imagini/bar.jpg" alt="Masă de lemn în restaurant">
+            </div>
+            <div class="col-6 col-lg-3 mb-3">
+                <img class="img-thumbnail w-100" src="./imagini/4.jpg" alt="Cocktailurile casei">
+            </div>
+            <div class="col-6 col-lg-3 mb-3">
+                <img class="img-thumbnail w-100" src="./imagini/2.jpg" alt="Aripioare picante">
+            </div>
+        </div>
+    </div>
+
+    <footer class="subsol mt-5 py-4" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-4">
+                    <p class="fw-bold mb-1">Contact</p>
+                    <p class="mb-1">Strada Exemplu nr. 10, Cluj-Napoca</p>
+                    <p class="mb-1">Telefon: <a href="tel:+40772884621">0772 884 621</a></p>
+                    <p>E-mail: <a href="mailto:salviarestaurant@gmail.com">salviarestaurant@gmail.com</a></p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <p class="fw-bold mb-1">Program</p>
+                    <p class="mb-1">Luni – joi: 12:00 – 23:00</p>
+                    <p class="mb-1">Vineri – sâmbătă: 12:00 – 01:00</p>
+                    <p>Duminică: 12:00 – 22:00</p>
+                </div>
+                <div class="col-12 col-md-4 text-md-end social">
+                    <p class="fw-bold mb-1">Urmăriți-ne</p>
+                    <a class="me-3" href="https://www.facebook.com" target="_blank">
+                        <i class="bi bi-facebook" aria-label="Facebook"></i>
+                    </a>
+                    <a class="me-3" href="https://www.instagram.com" target="_blank">
+                        <i class="bi bi-instagram" aria-label="Instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com" target="_blank">
+                        <i class="bi bi-tiktok" aria-label="TikTok"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="text-center">© 2026 Salvia. Toate drepturile rezervate.</div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
